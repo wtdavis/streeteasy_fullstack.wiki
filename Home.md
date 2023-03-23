@@ -1,1 +1,10 @@
-Welcome to the streeteasy_fullstack wiki!
+## StreetEasy fullstack clone by Will Davis
+
+[Hosted on Render](https://render.com/) (but not yet)
+
+
+- MVP list\
+- Database Schema\
+- Sample State\
+- Frontend Routes and Components\
+- Backend Routes\
