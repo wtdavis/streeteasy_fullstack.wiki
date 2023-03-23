@@ -3,7 +3,7 @@
 [Hosted on Render](https://render.com/) (but not yet)
 
 
-- MVP list
+- [MVP list](mvp_list)
 - Database Schema
 - Sample State
 - Frontend Routes and Components
