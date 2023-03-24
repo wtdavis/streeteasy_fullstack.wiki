@@ -1,6 +1,6 @@
 # Postgres Database Schema for streeteasy clone
 
-## Users
+## `Users`
 | **column name**   | **data type** | **details**               |
 |-------------------|---------------|---------------------------|
 | `id`              | bigint        | not null, primary key     |
@@ -15,22 +15,29 @@
 - `has_many favorited listings through favorites`
 - `has_many listings`
 
-## Listings
+## `Listings`
 | **column name** | **data type** | **details**               |
 |-----------------|---------------|---------------------------|
 | `id`            | bigint        | not null, primary key     |
 | `lister_id`     | bigint        | not null, foreign key     |
 | `price`         | bigint        | not null                  |
 | `type`          | string        | not null                  |
-| `location`      | bigint        | not null, indexed, unique |
+| `location`      | string        | not null, indexed, unique |
 | `capacity`      | bigint        | not null                  |
+
+- `lister_id` references `users`
 - index on `location, unique:true`
 - `has_many user_favorites through favorites`
 - `belongs_to user`
 
 
-Favorites (join table
-user_id
-listing_id
+## `Favorites` (join table)
+| **column name** | **data type** | **details** |
+|-----------------|---------------|-------------|
+| `user_id`       | bigint        | not null    |
+| `listing_id`    | bigint        | not null    |
+
+- `user_id` references `users`
+- `listing_id` references `listings`
 
 boroughs
