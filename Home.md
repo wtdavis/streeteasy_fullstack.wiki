@@ -2,7 +2,7 @@
 
 [Hosted on Render](https://render.com/) (but not yet)
 
-
+- [Feature List](feature_list)
 - [MVP list](mvp_list)
 - Database Schema
 - Sample State
