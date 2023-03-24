@@ -1,6 +1,7 @@
 ## Minimum Viable Product
 
-These are the features that my project will include, as well as bonuses should time allow:
+These are the features that my project will include, as well as bonuses should time allow. These are in addition to standard \
+features like user authentication, hosting on Render, and a production readMe (see [Features List](features_list) )
 
 - Feature 1: Listings - CRUD\
 Once logged in, users will be able to list \
