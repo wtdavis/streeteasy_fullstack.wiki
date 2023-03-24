@@ -4,7 +4,7 @@
 
 - [Feature List](feature_list)
 - [MVP list](mvp_list)
-- Database Schema
+- [Database Schema](db_schema)
 - Sample State
 - Frontend Routes and Components
 - Backend Routes
