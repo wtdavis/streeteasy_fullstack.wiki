@@ -34,6 +34,7 @@
 ## `Favorites` (join table)
 | **column name** | **data type** | **details** |
 |-----------------|---------------|-------------|
+| `id`            | bigint        | not null, primary key |
 | `user_id`       | bigint        | not null    |
 | `listing_id`    | bigint        | not null    |
 
