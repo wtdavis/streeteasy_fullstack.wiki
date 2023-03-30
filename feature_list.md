@@ -17,8 +17,9 @@
 + `Mousing over a listing will display its location on an inlaid mini-map`
 + `A full size map will display all listing locations simultaneously`
 #### `6. Search (1-2 days)`
-+ `Listings will available to search by text association`
-+ `Listings will be searchable by 
++ `Users can search listings by text association`
++ `Users can search listings sorted by location or price`
++ `Users can modify search by specifying criteria` 
 #### `7. Production ReadMe (ongoing)`
  
 #### Bonus
