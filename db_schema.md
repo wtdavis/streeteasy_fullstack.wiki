@@ -38,10 +38,10 @@
 | **column name** | **data type** | **details** |
 |-----------------|---------------|-------------|
 | `id`            | bigint        | not null, primary key |
-| `user_id`       | bigint        | not null    |
-| `listing_id`    | bigint        | not null    |
+| `user_id`       | bigint        | not null, indexed, foreign key   |
+| `listing_id`    | bigint        | not null, indexed, foreign key   |
 | `created_at`    | datetime      | not null    |
-| `updated_at`    |  datetime     | not n       |
+| `updated_at`    |  datetime     | not null      |
 
 - `user_id` references `users`
 - `listing_id` references `listings`
