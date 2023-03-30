@@ -16,5 +16,4 @@
 - `/user/:userId`
    + `UserShow component`
      + `Favorites component`
-
        + `ListingIndexItem component`
