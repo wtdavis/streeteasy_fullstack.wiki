@@ -1,12 +1,12 @@
 ### My streeteasy clone will include, as features:
 
-- User Authentication (2 days)
-- Hosting on Render (1/2 day)
-- Production ReadMe (ongoing)
-- Listings: CRUD feature (1 day)
-- Favorites: CRUD feature (2 days)
-- Maps: API feature (2 days)
-- Search (1-2 days)
+### `1. Hosting on Render (1/2 day)`
+### `2. User Authentication (2 days)`
+### `3. Listings: CRUD feature (1 day)`
+### `4. Favorites: CRUD feature (2 days)`
+### `5. Maps: API feature (2 days)`
+### `6. Search (1-2 days)`
+### `7. Production ReadMe (ongoing)`
  
 ### Bonus
 - Ask a question (1-2 days)
