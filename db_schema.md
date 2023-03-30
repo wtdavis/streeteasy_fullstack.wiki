@@ -24,6 +24,8 @@
 | `type`          | string        | not null                  |
 | `location`      | string        | not null, indexed, unique |
 | `capacity`      | bigint        | not null                  |
+| `created_at`      | datetime      | not null                  |
+| `updated_at`      | datetime      | not null                  |
 
 - `lister_id` references `users`
 - index on `location, unique:true`
@@ -37,6 +39,8 @@
 | `id`            | bigint        | not null, primary key |
 | `user_id`       | bigint        | not null    |
 | `listing_id`    | bigint        | not null    |
+| `created_at`      | datetime      | not null                  |
+| `updated_at`      | datetime      | not null                  |
 
 - `user_id` references `users`
 - `listing_id` references `listings`
