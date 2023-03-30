@@ -20,11 +20,14 @@
 |-----------------|---------------|---------------------------|
 | `id`            | bigint        | not null, primary key     |
 | `lister_id`     | bigint        | not null, foreign key     |
-| `price`         | bigint        | not null                  |
+| `building_id    | bigint        | not null, indexed, foreign key |
+| `price`         | bigint        | not null, indexed         |
 | `type`          | string        | not null                  |
 | `location`      | string        | not null, indexed, unique |
 | `capacity`      | bigint        | not null                  |
-| `borough`       | string        | not null
+| `borough`       | string        | not null, indexed         |
+| `address`       | string        | not null                  |
+| `description`   | text          |                           |
 | `created_at`    | datetime      | not null                  |
 | `updated_at`    | datetime      | not null                  |
 
