@@ -36,6 +36,15 @@
 - `has_many user_favorites through favorites`
 - `belongs_to user`
 
+## `buildings` 
+| **column name** | **data type** | **details** |
+|-----------------|---------------|-------------|
+|`id`             | bigint        | not null, primary key|
+|`location`       |string         | not null    |
+| `address`       | string        | not null    |
+| `name`          | string        | not null, indexed|
+| `description`   | string        | not null    |
+`has_many listings`
 
 ## `favorites` (join table)
 | **column name** | **data type** | **details** |
