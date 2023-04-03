@@ -1,4 +1,7 @@
-### My streeteasy clone will include, as features:
+#### My StreetEasy clone will allow users to list property for sale or rent in New York City, \
+and to search listed properties to find somewhere to live.
+
+### Features:
 
 #### `1. Hosting on Render (1/2 day)`
 
