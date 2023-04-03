@@ -2,7 +2,7 @@
 
 ## HTML:
 
-`GET /` - index.html
+`GET /` - StaticPagesController#index
 
 ## API Endpoints:
 
