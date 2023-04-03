@@ -1,4 +1,4 @@
-#### My StreetEasy clone will allow users to list property for sale or rent in New York City, \
+My StreetEasy clone will allow users to list property for sale or rent in New York City, \
 and to search listed properties to find somewhere to live.
 
 ### Features:
