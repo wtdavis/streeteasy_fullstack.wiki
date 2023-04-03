@@ -25,7 +25,7 @@
 | `type`          | string        | not null                  |
 | `location`      | string        | not null, indexed, unique |
 | `num_bedrooms`  | bigint        | not null                  |
-| `num_baths      | bigint       | not null                 |
+| `num_baths`      | bigint       | not null                 |
 | `borough`       | string        | not null, indexed         |
 | `address`       | string        | not null                  |
 | `description`   | text          |                           |
