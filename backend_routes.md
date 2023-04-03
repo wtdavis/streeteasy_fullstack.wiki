@@ -1,5 +1,11 @@
 ## StreetEasy clone Backend Routes
 
+## HTML:
+
+`GET /` - index.html
+
+## API Endpoints:
+
 ### Listings:
 
 - `GET /api/listings` - shows listings, re: listings search
