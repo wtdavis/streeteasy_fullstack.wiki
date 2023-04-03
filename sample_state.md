@@ -24,7 +24,7 @@
         listings: {
                 2: {
                  id: 2,
-                 lister_id: 4,
+                 listerId: 4,
                  price: 17_000,
                  type: "sale",
                  location: "20000.2022, 11313.099, 0.551",
@@ -32,7 +32,7 @@
                   },
                 4: {
                  id: 4,
-                 lister_id: 2,
+                 listerId: 2,
                  price: 500,
                  type: "rent",
                  location: "74.00040, -91.0330",
@@ -42,13 +42,13 @@
        favorites: {
                 1: {
                  id: 1,
-                 user_id: 1,
-                 listing_id: 4
+                 userId: 1,
+                 listingId: 4
                  },
                 2: {
                  id: 2,
-                 user_id: 3,
-                 listing_id: 12
+                 userId: 3,
+                 listingId: 12
                  }
           }
   }
