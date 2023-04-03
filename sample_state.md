@@ -50,6 +50,16 @@
                  userId: 3,
                  listingId: 12
                  }
+          },
+             ui: {
+               modal: true/false,
+          },
+         errors: {
+               loginForm: ["Incorrect Credentials"],
+               listingForm: ["Missing required fields"]
+          },
+        session: { 
+               currentUserId: 404
           }
   }
 }
