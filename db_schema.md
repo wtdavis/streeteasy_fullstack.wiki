@@ -20,7 +20,7 @@
 |-----------------|---------------|---------------------------|
 | `id`            | bigint        | not null, primary key     |
 | `lister_id`     | bigint        | not null, foreign key     |
-| `building_id    | bigint        | not null, indexed, foreign key |
+| `building_id`    | bigint        | not null, indexed, foreign key |
 | `price`         | bigint        | not null, indexed         |
 | `type`          | string        | not null                  |
 | `location`      | string        | not null, indexed, unique |
